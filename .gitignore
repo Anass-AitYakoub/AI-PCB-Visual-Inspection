@@ -1,0 +1,30 @@
+# Local environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.env
+.env.*
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data, weights and generated outputs (preserve locally, do not stage)
+data/
+models/
+results/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.npz
+*.npy
+*.zip
+*.tar
+*.gz
+*.cache

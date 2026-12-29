@@ -1,0 +1,33 @@
+model,task,subset,metric,value,unit,samples
+Custom CNN,patch classification,all,accuracy,0.9526,fraction,3417
+Custom CNN,patch classification,all,macro_f1,0.9520,fraction,3417
+Custom CNN,patch classification,all,macro_precision,0.9555,fraction,3417
+Custom CNN,patch classification,all,macro_recall,0.9511,fraction,3417
+Custom CNN,patch classification,seen_trainval_group,accuracy,0.9484,fraction,1066
+Custom CNN,patch classification,unseen_trainval_group,accuracy,0.9545,fraction,2351
+YOLO11n,detection,all,mAP50,0.9532,fraction,500
+YOLO11n,detection,all,mAP50_95,0.6655,fraction,500
+YOLO11n,detection,all,AR100,0.7249,fraction,500
+YOLO11n,detection,seen_trainval_group,mAP50,0.9526,fraction,168
+YOLO11n,detection,seen_trainval_group,mAP50_95,0.6583,fraction,168
+YOLO11n,detection,seen_trainval_group,AR100,0.7107,fraction,168
+YOLO11n,detection,unseen_trainval_group,mAP50,0.9552,fraction,332
+YOLO11n,detection,unseen_trainval_group,mAP50_95,0.6713,fraction,332
+YOLO11n,detection,unseen_trainval_group,AR100,0.7321,fraction,332
+Faster R-CNN,detection,all,mAP50,0.9564,fraction,500
+Faster R-CNN,detection,all,mAP50_95,0.7451,fraction,500
+Faster R-CNN,detection,all,AR100,0.8184,fraction,500
+Faster R-CNN,detection,seen_trainval_group,mAP50,0.9707,fraction,168
+Faster R-CNN,detection,seen_trainval_group,mAP50_95,0.7533,fraction,168
+Faster R-CNN,detection,seen_trainval_group,AR100,0.8129,fraction,168
+Faster R-CNN,detection,unseen_trainval_group,mAP50,0.9539,fraction,332
+Faster R-CNN,detection,unseen_trainval_group,mAP50_95,0.7463,fraction,332
+Faster R-CNN,detection,unseen_trainval_group,AR100,0.8213,fraction,332
+YOLO11n,CPU benchmark,paired_30_images,mean_latency,76.79,ms,60
+YOLO11n,CPU benchmark,paired_30_images,median_latency,69.71,ms,60
+YOLO11n,CPU benchmark,paired_30_images,p95_latency,114.28,ms,60
+YOLO11n,CPU benchmark,paired_30_images,throughput,13.02,images/s,60
+Faster R-CNN,CPU benchmark,paired_30_images,mean_latency,1370.90,ms,60
+Faster R-CNN,CPU benchmark,paired_30_images,median_latency,1331.43,ms,60
+Faster R-CNN,CPU benchmark,paired_30_images,p95_latency,1714.23,ms,60
+Faster R-CNN,CPU benchmark,paired_30_images,throughput,0.73,images/s,60

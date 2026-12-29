@@ -1,0 +1,6 @@
+# Install in the existing project virtual environment (keep its CPU Torch/Torchvision).
+streamlit>=1.40,<2
+ultralytics==8.4.263
+Pillow
+numpy
+pandas
