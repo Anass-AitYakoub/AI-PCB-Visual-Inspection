@@ -121,4 +121,8 @@ Expected checkpoint filenames inside `models/`:
 
 DeepPCB contains aligned, thresholded PCB image pairs, including artificially introduced defects. Some official test PCB groups also occur in the training/validation split. We report the 332-image unseen-group subset separately. The results describe this specific benchmark, not production-ready industrial inspection or performance on arbitrary camera images. Confidence scores are not calibrated probabilities.
 
-Dataset and pretrained weights are not bundled by this documentation package. Consult the [third-party notices](docs/THIRD_PARTY_NOTICES.md) before distributing code, checkpoints, dataset images, or a hosted derivative.
+## License
+
+The original project source code is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE). Third-party software, datasets and model assets retain their respective licenses and terms.
+
+This is a source-only repository: dataset images, pretrained and fine-tuned checkpoints, and generated full evaluation outputs are not bundled. Follow the reproduction guide to obtain data and train models locally, subject to applicable terms. Consult the [third-party notices](docs/THIRD_PARTY_NOTICES.md) before distributing checkpoints, dataset images, or a hosted derivative.
