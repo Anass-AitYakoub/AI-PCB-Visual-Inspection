@@ -2,8 +2,6 @@
 
 A deep-learning inspection system for detecting and classifying printed circuit board (PCB) defects from aligned images. The project combines a custom convolutional neural network trained from scratch, two transfer-learned object detectors, a controlled performance benchmark, and a local interactive application.
 
-**Author:** Anass Ait Yakoub · Electrical Engineering, Concordia University
-
 ## Results at a glance
 
 ### Full-image detection
@@ -126,3 +124,10 @@ DeepPCB contains aligned, thresholded PCB image pairs, including artificially in
 The original project source code is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE). Third-party software, datasets and model assets retain their respective licenses and terms.
 
 This is a source-only repository: dataset images, pretrained and fine-tuned checkpoints, and generated full evaluation outputs are not bundled. Follow the reproduction guide to obtain data and train models locally, subject to applicable terms. Consult the [third-party notices](docs/THIRD_PARTY_NOTICES.md) before distributing checkpoints, dataset images, or a hosted derivative.
+
+## Author
+
+**Anass Ait Yakoub**  
+Electrical Engineering Student, Concordia University
+
+[GitHub profile](https://github.com/Anass-AitYakoub)
